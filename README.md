@@ -11,7 +11,7 @@ A data-driven study of how idols adapt across regional markets in the Greater Ba
 | `README.md` | This page — repository overview and index. |
 | `report/` | Full paper (`.docx`, **working draft — subject to revision**). Replace the file directly when updated. |
 | `data/sample_data.csv` | Raw 40-row demonstration dataset (byte-identical to the source). |
-| `data/*.md` | The 15 tables of the original workbook, each rendered as a standalone Markdown file — no `.xlsx` needed. |
+| `data/*.md` | The workbook's 15 tables, consolidated into 5 Markdown files (Data + 4 grouped tables) — no `.xlsx` needed. |
 
 ## What the study does
 
@@ -23,25 +23,15 @@ A data-driven study of how idols adapt across regional markets in the Greater Ba
 
 ## Data tables (`data/*.md`)
 
-Each sheet of the original workbook is now a Markdown file in `data/`:
+The workbook's 15 tables are consolidated into 5 Markdown files in `data/` to keep the file list tidy:
 
 | File | Category | Maps to |
 |---|---|---|
 | [README.md](data/README.md) | Workbook overview & environment | — |
 | [Data.md](data/Data.md) | Full dataset (40×5) | Appendix A |
-| [DataDictionary.md](data/DataDictionary.md) | Feature / target definitions | Table 1, A1 |
-| [Descriptive.md](data/Descriptive.md) | Descriptive statistics | §4.2 |
-| [Correlation.md](data/Correlation.md) | Correlation matrix | Figure 3 |
-| [OLS_Regression.md](data/OLS_Regression.md) | OLS coefficients | Table 3, Figure 4 |
-| [OLS_Summary.md](data/OLS_Summary.md) | R² / F-statistic | §4.3 |
-| [Model_Metrics.md](data/Model_Metrics.md) | MAE / MSE / RMSE / MAPE | Table 4 |
-| [CrossValidation.md](data/CrossValidation.md) | 5-fold CV results | Table 5, Figure 9 |
-| [VIF.md](data/VIF.md) | Multicollinearity | Table 6, Figure 8 |
-| [SeedStability.md](data/SeedStability.md) | Test R² across seeds | Table 8, Figure 11 |
-| [Baseline.md](data/Baseline.md) | OLS vs mean baseline | Table 7, Figure 10 |
-| [CaseCoding.md](data/CaseCoding.md) | Case feature codes | Table 2, Figure 1 |
-| [CasePredictions.md](data/CasePredictions.md) | Case predicted scores | §4.9, Figure 6 |
-| [ROI.md](data/ROI.md) | Illustrative ROI analysis | Table 10 |
+| [Data_Overview.md](data/Data_Overview.md) | Data Dictionary, Descriptive statistics, Correlation matrix | Table 1/A1, §4.2, Figure 3 |
+| [Model_and_Regression_Results.md](data/Model_and_Regression_Results.md) | OLS coefficients, R²/F, metrics, 5-fold CV, VIF, seed stability, baseline | Tables 3–8, Figures 4, 8–11 |
+| [Case_Analysis.md](data/Case_Analysis.md) | Case coding, predicted scores, ROI | Table 2/10, Figures 1, 6 |
 
 > Rounding differences between the paper text and the workbook (e.g. β 0.068 vs 0.067) follow the workbook values in `data/*.md`.
 
