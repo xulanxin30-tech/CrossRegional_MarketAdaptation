@@ -1,4 +1,4 @@
-# Case Analysis
+# 🎯 Case Analysis
 
 Feature coding, fitted-model predictions, and the illustrative ROI analysis for the two coded cases.
 

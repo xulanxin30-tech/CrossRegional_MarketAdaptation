@@ -1,4 +1,4 @@
-# Model & Regression Results
+# 🧮 Model & Regression Results
 
 Full-sample OLS fit, evaluation metrics, cross-validation, multicollinearity, seed stability, and the mean-baseline comparison.
 

@@ -1,4 +1,4 @@
-# Data — 40×5 Demonstration Dataset
+# 📊 Data — 40×5 Demonstration Dataset
 
 Synthetic demonstration dataset (seed 42, n=40). Four features plus the adaptation target.
 
